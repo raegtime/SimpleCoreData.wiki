@@ -23,6 +23,7 @@ import "NSManagedObject+Data.h"
 
 -(void)methodFoo
 {
+
          //get all entities of MyCustomEntity
          NSArray *myCostumEntities = [MyCustomEntity allEntitiesWithSortDescriptors:nil];
 

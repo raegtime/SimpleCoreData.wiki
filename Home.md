@@ -1,6 +1,6 @@
 Welcome to the SimpleCoreData wiki!
 
-How to install:
+**How to install:**
 
 (0. Create Project with CoreData)
 
@@ -11,7 +11,7 @@ How to install:
 3. DONE :-)
 
 
-How to use it:
+**How to use it:**
 
 
 in your ViewController class:
